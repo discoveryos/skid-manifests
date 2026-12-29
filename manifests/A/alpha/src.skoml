@@ -1,0 +1,5 @@
+package is alpha
+version is 1.0.0
+the source lives at https://github.com/discoveryos/alpha
+license is MIT
+depends on beta ^1.0

@@ -1,0 +1,2 @@
+build with ./configure --prefix={prefix}
+build with make -j{jobs}

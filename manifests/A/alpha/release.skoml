@@ -1,0 +1,2 @@
+release is artifacts/alpha-{version}.skdp
+main executable is bin/alpha

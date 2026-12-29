@@ -1,0 +1,5 @@
+package is gamma
+version is 0.4.1
+the source lives at https://codeberg.org/discoveryos/gamma
+license is MIT
+requires cargo

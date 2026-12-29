@@ -1,0 +1,2 @@
+build with cargo build --release --locked
+build produces target/release/gamma
