@@ -5,3 +5,5 @@ license is GPL-2.0-or-later
 depends on ncurses ^6
 requires gcc
 requires make
+requires autoconf
+requires automake
