@@ -1,0 +1,2 @@
+release is https://github.com/libsdl-org/SDL/releases/download/release-{version}/SDL2-{version}.tar.gz
+main executable is bin/sdl2-config

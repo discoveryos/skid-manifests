@@ -1,0 +1,4 @@
+build with meson setup build --prefix={prefix}
+build with ninja -C build
+build with ninja -C build install
+build produces bin/gtk4-demo

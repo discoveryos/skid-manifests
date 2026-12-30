@@ -1,0 +1,2 @@
+release is https://github.com/openjdk/jdk/archive/refs/tags/jdk-{version}-ga.tar.gz
+main executable is bin/java

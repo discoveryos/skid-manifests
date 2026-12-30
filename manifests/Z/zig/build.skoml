@@ -1,0 +1,4 @@
+build with cmake -B build -DCMAKE_BUILD_TYPE=Release
+build with cmake --build build -j{jobs}
+build with cmake --install build
+build produces bin/zig

@@ -1,0 +1,9 @@
+package is pixman
+version is 0.46.0
+the source lives at https://gitlab.freedesktop.org/pixman/pixman
+license is MIT
+requires gcc
+requires make
+requires meson
+requires ninja
+requires pkg-config

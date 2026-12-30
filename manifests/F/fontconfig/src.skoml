@@ -1,0 +1,9 @@
+package is fontconfig
+version is 2.16.0
+the source lives at https://gitlab.freedesktop.org/fontconfig/fontconfig
+license is MIT
+depends on freetype ^2.13
+requires gcc
+requires make
+requires pkg-config
+requires gperf

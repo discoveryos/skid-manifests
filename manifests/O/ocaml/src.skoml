@@ -1,0 +1,6 @@
+package is ocaml
+version is 5.3.0
+the source lives at https://github.com/ocaml/ocaml
+license is LGPL-2.1-only
+requires gcc
+requires make

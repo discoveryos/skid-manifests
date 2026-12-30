@@ -1,0 +1,12 @@
+package is pango
+version is 1.56.3
+the source lives at https://gitlab.gnome.org/GNOME/pango
+license is LGPL-2.1-or-later
+depends on glib ^2.84
+depends on harfbuzz ^11
+depends on freetype ^2.13
+requires gcc
+requires make
+requires meson
+requires ninja
+requires pkg-config

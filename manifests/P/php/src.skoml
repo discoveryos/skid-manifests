@@ -1,0 +1,9 @@
+package is php
+version is 8.4.8
+the source lives at https://github.com/php/php-src
+license is PHP-3.01
+depends on zlib ^1.2
+depends on openssl ^3
+requires gcc
+requires make
+requires pkg-config

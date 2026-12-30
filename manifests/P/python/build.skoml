@@ -1,0 +1,4 @@
+build with ./configure --prefix={prefix} --enable-optimizations
+build with make -j{jobs}
+build with make install
+build produces bin/python3

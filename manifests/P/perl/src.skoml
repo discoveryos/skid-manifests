@@ -1,0 +1,6 @@
+package is perl
+version is 5.40.1
+the source lives at https://github.com/Perl/perl5
+license is Artistic-1.0-Perl
+requires gcc
+requires make

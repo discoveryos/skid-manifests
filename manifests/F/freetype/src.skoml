@@ -1,0 +1,8 @@
+package is freetype
+version is 2.13.3
+the source lives at https://gitlab.freedesktop.org/freetype/freetype
+license is FTL
+depends on libpng ^1.6
+requires gcc
+requires make
+requires pkg-config

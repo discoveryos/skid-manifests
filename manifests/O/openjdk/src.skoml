@@ -1,0 +1,7 @@
+package is openjdk
+version is 21.0.7
+the source lives at https://github.com/openjdk/jdk
+license is GPL-2.0-only-with-classpath-exception
+requires gcc
+requires make
+requires autoconf

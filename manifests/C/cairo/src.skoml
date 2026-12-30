@@ -1,0 +1,9 @@
+package is cairo
+version is 1.18.4
+the source lives at https://gitlab.freedesktop.org/cairo/cairo
+license is LGPL-2.1-or-later
+depends on pixman ^0.46
+depends on freetype ^2.13
+requires gcc
+requires make
+requires pkg-config

@@ -1,0 +1,6 @@
+package is bash
+version is 5.2.37
+the source lives at https://git.savannah.gnu.org/cgit/bash.git
+license is GPL-3.0-or-later
+requires gcc
+requires make

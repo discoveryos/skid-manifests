@@ -1,0 +1,2 @@
+release is https://gitlab.haskell.org/ghc/ghc/-/archive/ghc-{version}-release/ghc-{version}.tar.gz
+main executable is bin/ghc

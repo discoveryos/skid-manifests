@@ -1,0 +1,4 @@
+build with cmake -B build -GNinja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX={prefix}
+build with ninja -C build
+build with ninja -C install
+build produces bin/qmake6

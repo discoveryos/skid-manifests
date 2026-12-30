@@ -1,0 +1,2 @@
+release is https://github.com/ziglang/zig/archive/refs/tags/{version}.tar.gz
+main executable is bin/zig

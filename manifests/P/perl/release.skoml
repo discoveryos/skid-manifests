@@ -1,0 +1,2 @@
+release is https://www.cpan.org/src/5.0/perl-{version}.tar.gz
+main executable is bin/perl

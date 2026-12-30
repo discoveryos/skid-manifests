@@ -1,0 +1,5 @@
+package is nim
+version is 2.2.4
+the source lives at https://github.com/nim-lang/Nim
+license is MIT
+requires gcc

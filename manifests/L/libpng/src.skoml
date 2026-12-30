@@ -1,0 +1,7 @@
+package is libpng
+version is 1.6.50
+the source lives at https://github.com/pnggroup/libpng
+license is libpng-2.0
+depends on zlib ^1.2
+requires gcc
+requires make

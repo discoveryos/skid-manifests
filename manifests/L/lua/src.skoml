@@ -1,0 +1,6 @@
+package is lua
+version is 5.4.8
+the source lives at https://www.lua.org/
+license is MIT
+requires gcc
+requires make

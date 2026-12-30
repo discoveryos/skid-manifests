@@ -1,0 +1,11 @@
+package is gdk-pixbuf
+version is 2.42.12
+the source lives at https://gitlab.gnome.org/GNOME/gdk-pixbuf
+license is LGPL-2.1-or-later
+depends on glib ^2.84
+depends on libpng ^1.6
+requires gcc
+requires make
+requires meson
+requires ninja
+requires pkg-config

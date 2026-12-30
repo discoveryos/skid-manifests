@@ -1,0 +1,7 @@
+package is ghc
+version is 9.12.2
+the source lives at https://gitlab.haskell.org/ghc/ghc
+license is BSD-3-Clause
+requires gcc
+requires make
+requires python3

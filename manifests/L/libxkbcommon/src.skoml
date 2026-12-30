@@ -1,0 +1,9 @@
+package is libxkbcommon
+version is 1.8.1
+the source lives at https://github.com/xkbcommon/libxkbcommon
+license is MIT
+requires gcc
+requires make
+requires meson
+requires ninja
+requires pkg-config

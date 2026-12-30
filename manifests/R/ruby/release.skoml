@@ -1,0 +1,2 @@
+release is https://github.com/ruby/ruby/archive/refs/tags/v{version}.tar.gz
+main executable is bin/ruby

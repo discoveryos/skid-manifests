@@ -1,0 +1,10 @@
+package is harfbuzz
+version is 11.0.1
+the source lives at https://github.com/harfbuzz/harfbuzz
+license is MIT
+requires gcc
+requires make
+requires meson
+requires ninja
+requires pkg-config
+requires python3

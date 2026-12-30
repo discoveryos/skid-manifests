@@ -1,0 +1,2 @@
+release is https://go.dev/dl/go{version}.src.tar.gz
+main executable is bin/go

@@ -1,0 +1,2 @@
+release is https://github.com/ocaml/ocaml/archive/refs/tags/{version}.tar.gz
+main executable is bin/ocaml

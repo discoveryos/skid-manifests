@@ -1,0 +1,15 @@
+package is gtk4
+version is 4.18.4
+the source lives at https://gitlab.gnome.org/GNOME/gtk
+license is LGPL-2.1-or-later
+depends on glib ^2.84
+depends on cairo ^1.18
+depends on pango ^1.56
+depends on gdk-pixbuf ^2.42
+depends on harfbuzz ^11
+depends on wayland ^1.23
+requires gcc
+requires make
+requires meson
+requires ninja
+requires pkg-config

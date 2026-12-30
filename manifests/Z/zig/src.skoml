@@ -1,0 +1,5 @@
+package is zig
+version is 0.14.1
+the source lives at https://github.com/ziglang/zig
+license is MIT
+requires gcc

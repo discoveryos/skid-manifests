@@ -1,0 +1,12 @@
+package is mesa
+version is 25.1.4
+the source lives at https://gitlab.freedesktop.org/mesa/mesa
+license is MIT
+depends on wayland ^1.23
+depends on libxkbcommon ^1.8
+requires gcc
+requires make
+requires meson
+requires ninja
+requires python3
+requires pkg-config

@@ -1,0 +1,4 @@
+build with bash configure --prefix={prefix}
+build with make -j{jobs} images
+build with make install
+build produces bin/java

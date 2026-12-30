@@ -1,0 +1,3 @@
+build with cd src && ./make.bash
+build with make install
+build produces bin/go

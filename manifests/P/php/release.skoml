@@ -1,0 +1,2 @@
+release is https://www.php.net/distributions/php-{version}.tar.gz
+main executable is bin/php

@@ -1,0 +1,2 @@
+release is https://www.python.org/ftp/python/{version}/Python-{version}.tgz
+main executable is bin/python3

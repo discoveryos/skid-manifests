@@ -1,0 +1,6 @@
+package is sdl2
+version is 2.32.10
+the source lives at https://github.com/libsdl-org/SDL
+license is Zlib
+requires gcc
+requires cmake

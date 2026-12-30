@@ -1,0 +1,12 @@
+package is qt6
+version is 6.9.1
+the source lives at https://code.qt.io/qt/qtbase.git
+license is LGPL-3.0-or-later
+depends on glib ^2.84
+depends on wayland ^1.23
+depends on libxkbcommon ^1.8
+requires gcc
+requires cmake
+requires ninja
+requires python3
+requires pkg-config

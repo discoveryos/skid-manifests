@@ -1,0 +1,2 @@
+release is https://nodejs.org/dist/v{version}/node-v{version}.tar.gz
+main executable is bin/node

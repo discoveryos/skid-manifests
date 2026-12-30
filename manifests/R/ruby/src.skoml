@@ -1,0 +1,8 @@
+package is ruby
+version is 3.4.3
+the source lives at https://github.com/ruby/ruby
+license is Ruby
+depends on zlib ^1.2
+depends on openssl ^3
+requires gcc
+requires make

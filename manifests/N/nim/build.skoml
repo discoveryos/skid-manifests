@@ -1,0 +1,5 @@
+build with sh build.sh
+build with ./bin/nim c koch
+build with ./koch boot -d:release
+build with ./koch install {prefix}
+build produces bin/nim
