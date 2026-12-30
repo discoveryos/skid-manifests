@@ -5,3 +5,5 @@ license is BSD-3-Clause
 requires gcc
 requires make
 requires pkg-config
+requires autoconf
+requires automake

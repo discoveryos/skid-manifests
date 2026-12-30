@@ -5,3 +5,4 @@ license is GPL-2.0-or-later
 requires gcc
 requires make
 requires meson
+requires ninja

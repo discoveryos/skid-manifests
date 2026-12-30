@@ -6,3 +6,4 @@ requires gcc
 requires make
 requires meson
 requires python3
+requires ninja

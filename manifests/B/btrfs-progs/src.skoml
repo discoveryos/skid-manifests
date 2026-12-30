@@ -5,3 +5,5 @@ license is GPL-3.0-or-later
 requires gcc
 requires make
 requires pkg-config
+requires autoconf
+requires automake
