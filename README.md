@@ -15,6 +15,31 @@ manifests/
 artifacts/         the packages themselves (.skdp)
 ```
 
+
+## What is in here
+
+17 packages, filed under their own first letter. Sources span GitHub, GitLab, Codeberg and self-hosted servers:
+
+| Ltr | Package | Version | Source | Kind |
+| --- | --- | --- | --- | --- |
+| A | `alpha` | 1.0.0 | github.com | demo |
+| B | `beta` | 1.2.0 | github.com | demo |
+| C | `cmake` | 3.31.6 | github.com | toolchain |
+| C | `curl` | 8.12.1 | github.com | library |
+| F | `forgejo` | 8.0.5 | codeberg.org | application |
+| G | `gamma` | 0.4.1 | codeberg.org | demo |
+| G | `gcc` | 15.1.0 | github.com | toolchain |
+| H | `htop` | 3.3.0 | github.com | application |
+| L | `libxml2` | 2.13.6 | gitlab | library |
+| M | `make` | 4.4.1 | self-hosted | toolchain |
+| N | `ncurses` | 6.5 | self-hosted | library |
+| O | `openssl` | 3.5.0 | github.com | library |
+| P | `pcre2` | 10.45 | github.com | library |
+| P | `pkg-config` | 0.29.2 | gitlab | toolchain |
+| S | `sqlite` | 3.49.1 | self-hosted | library |
+| W | `wayland` | 1.23.1 | gitlab | library |
+| Z | `zlib` | 1.3.1 | github.com | library |
+
 ## The `.skoml` dialect
 
 English-like, one statement per line.
