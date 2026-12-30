@@ -1,0 +1,7 @@
+package is openssh
+version is 10.7
+the source lives at https://github.com/openssh/openssh-portable
+license is BSD-2-Clause
+requires gcc
+requires make
+requires zlib

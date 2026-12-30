@@ -1,0 +1,6 @@
+package is libffi
+version is 3.4.8
+the source lives at https://github.com/libffi/libffi
+license is MIT
+requires gcc
+requires make

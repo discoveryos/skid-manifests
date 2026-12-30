@@ -1,0 +1,5 @@
+build with ./bootstrap.sh
+build with ./configure --prefix={prefix}
+build with make -j{jobs}
+build with make install
+build produces bin/patchelf

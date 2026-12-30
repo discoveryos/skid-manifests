@@ -1,0 +1,7 @@
+package is glibc
+version is 2.41
+the source lives at https://sourceware.org/git/glibc.git
+license is LGPL-2.1-or-later
+requires gcc
+requires make
+requires python3

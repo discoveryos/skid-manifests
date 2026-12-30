@@ -1,0 +1,5 @@
+package is automake
+version is 1.17
+the source lives at https://github.com/autotools-mirror/automake
+license is GPL-2.0-or-later
+requires autoconf

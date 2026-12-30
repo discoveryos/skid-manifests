@@ -1,0 +1,7 @@
+package is libevent
+version is 2.1.13
+the source lives at https://github.com/libevent/libevent
+license is BSD-3-Clause
+requires gcc
+requires make
+requires openssl

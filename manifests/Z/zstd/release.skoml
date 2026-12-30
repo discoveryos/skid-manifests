@@ -1,0 +1,2 @@
+release is https://github.com/facebook/zstd/releases/download/v{version}/zstd-{version}.tar.gz
+main executable is bin/zstd

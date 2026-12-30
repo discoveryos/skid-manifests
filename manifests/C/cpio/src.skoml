@@ -1,0 +1,6 @@
+package is cpio
+version is 2.15
+the source lives at https://github.com/gsallam/cpio
+license is GPL-3.0-or-later
+requires gcc
+requires make

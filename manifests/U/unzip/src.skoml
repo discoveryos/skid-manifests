@@ -1,0 +1,6 @@
+package is unzip
+version is 6.0
+the source lives at https://github.com/madler/unzip
+license is BSD-3-Clause
+requires gcc
+requires make

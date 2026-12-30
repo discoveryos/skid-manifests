@@ -1,0 +1,2 @@
+release is https://github.com/mesonbuild/meson/archive/refs/tags/{version}.tar.gz
+main executable is bin/meson

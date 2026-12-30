@@ -2,7 +2,7 @@ package is x11
 version is 1.8.12
 the source lives at https://gitlab.freedesktop.org/xorg/lib/libx11
 license is MIT
-depends on xorgproto ^7.6
+depends on xorgproto >=2024
 requires gcc
 requires make
 requires pkg-config

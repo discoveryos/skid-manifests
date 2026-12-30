@@ -1,0 +1,7 @@
+package is libarchive
+version is 3.8.1
+the source lives at https://github.com/libarchive/libarchive
+license is BSD-3-Clause
+requires gcc
+requires make
+requires pkg-config

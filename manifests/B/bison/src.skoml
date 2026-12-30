@@ -1,0 +1,5 @@
+package is bison
+version is 3.8.2
+the source lives at https://github.com/akimd/bison
+license is GPL-3.0-or-later
+requires m4

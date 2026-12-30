@@ -1,0 +1,7 @@
+package is iproute2
+version is 7.4.0
+the source lives at https://github.com/shemminger/iproute2
+license is GPL-2.0-or-later
+requires gcc
+requires make
+requires pkg-config

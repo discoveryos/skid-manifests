@@ -1,0 +1,1 @@
+build with cd icu4c/source && ./configure --prefix={prefix} && make -j{jobs} && make install

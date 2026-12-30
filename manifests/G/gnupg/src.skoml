@@ -1,0 +1,7 @@
+package is gnupg
+version is 2.5.25
+the source lives at https://github.com/gpg/gnupg
+license is GPL-3.0-or-later
+requires gcc
+requires make
+requires zlib

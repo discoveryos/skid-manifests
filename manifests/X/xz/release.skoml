@@ -1,0 +1,2 @@
+release is https://github.com/tukaani-project/xz/releases/download/v{version}/xz-{version}.tar.gz
+main executable is bin/xz

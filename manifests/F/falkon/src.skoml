@@ -1,0 +1,7 @@
+package is falkon
+version is 26.12.0
+the source lives at https://github.com/KDE/falkon
+license is GPL-3.0-or-later
+requires gcc
+requires cmake
+requires qt6

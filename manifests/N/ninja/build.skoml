@@ -1,0 +1,3 @@
+build with ./configure.py --prefix={prefix}
+build with ninja install
+build produces bin/ninja

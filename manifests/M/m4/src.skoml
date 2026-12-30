@@ -1,0 +1,6 @@
+package is m4
+version is 1.4.20
+the source lives at https://github.com/autotools-mirror/m4
+license is GPL-3.0-or-later
+requires gcc
+requires make

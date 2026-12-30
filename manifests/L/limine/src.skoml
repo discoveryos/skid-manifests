@@ -1,0 +1,6 @@
+package is limine
+version is 9.6.0
+the source lives at https://github.com/limine-bootloader/limine
+license is BSD-2-Clause
+requires cc
+requires make

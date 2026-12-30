@@ -1,0 +1,5 @@
+package is linux-firmware
+version is 2026.12.24
+the source lives at https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+license is GPL-2.0-only
+requires make

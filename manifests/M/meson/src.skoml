@@ -1,0 +1,5 @@
+package is meson
+version is 1.7.0
+the source lives at https://github.com/mesonbuild/meson
+license is Apache-2.0
+requires python3

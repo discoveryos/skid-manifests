@@ -1,0 +1,6 @@
+package is readline
+version is 8.2
+the source lives at https://github.com/mirror/readline
+license is GPL-3.0-or-later
+requires gcc
+requires make

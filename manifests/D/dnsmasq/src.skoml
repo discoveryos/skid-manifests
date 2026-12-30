@@ -1,0 +1,6 @@
+package is dnsmasq
+version is 2.91
+the source lives at https://github.com/imp/dnsmasq
+license is GPL-2.0-or-later
+requires gcc
+requires make

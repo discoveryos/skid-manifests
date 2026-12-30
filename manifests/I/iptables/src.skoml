@@ -1,0 +1,7 @@
+package is iptables
+version is 1.8.11
+the source lives at https://github.com/netfilter/iptables
+license is GPL-2.0-or-later
+requires gcc
+requires make
+requires pkg-config

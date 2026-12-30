@@ -1,0 +1,6 @@
+package is runit
+version is 2.5.2
+the source lives at http://smarden.org/runit
+license is ISC
+requires cc
+requires make

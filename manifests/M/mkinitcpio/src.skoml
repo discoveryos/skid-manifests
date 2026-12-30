@@ -1,0 +1,6 @@
+package is mkinitcpio
+version is 39.2
+the source lives at https://github.com/archlinux/mkinitcpio
+license is GPL-2.0-only
+requires bash
+requires make

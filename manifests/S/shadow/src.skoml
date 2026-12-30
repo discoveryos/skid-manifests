@@ -1,0 +1,7 @@
+package is shadow
+version is 4.17.4
+the source lives at https://github.com/shadow-maint/shadow
+license is BSD-3-Clause
+requires gcc
+requires make
+requires pkg-config

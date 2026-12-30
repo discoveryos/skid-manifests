@@ -1,0 +1,2 @@
+release is https://github.com/westes/flex/releases/download/v{version}/flex-{version}.tar.gz
+main executable is bin/flex

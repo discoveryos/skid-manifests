@@ -1,0 +1,2 @@
+release is https://busybox.net/downloads/busybox-{version}.tar.bz2
+main executable is bin/busybox

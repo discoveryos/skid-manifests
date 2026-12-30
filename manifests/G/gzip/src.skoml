@@ -1,0 +1,6 @@
+package is gzip
+version is 1.13
+the source lives at https://github.com/Distrotech/gzip
+license is GPL-3.0-or-later
+requires gcc
+requires make

@@ -1,0 +1,6 @@
+package is firefox
+version is 134.0
+the source lives at https://github.com/mozilla/gecko-dev
+license is MPL-2.0
+requires gcc
+requires make

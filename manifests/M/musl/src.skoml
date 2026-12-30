@@ -1,0 +1,6 @@
+package is musl
+version is 1.2.5
+the source lives at https://git.musl-libc.org/git/musl
+license is MIT
+requires gcc
+requires make

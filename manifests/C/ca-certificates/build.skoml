@@ -1,0 +1,2 @@
+build with make -j{jobs}
+build with make install DESTDIR={prefix}

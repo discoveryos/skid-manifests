@@ -1,0 +1,6 @@
+package is tar
+version is 1.35
+the source lives at https://github.com/Distrotech/tar
+license is GPL-3.0-or-later
+requires gcc
+requires make

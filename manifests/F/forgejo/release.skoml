@@ -1,2 +1,2 @@
-release is https://codeberg.org/forgejo/forgejo/releases/download/v{version}/forgejo-{version}-linux-{arch}.tar.gz
+release is https://codeberg.org/forgejo/forgejo/releases/download/v{version}/forgejo-src-{version}.tar.gz
 main executable is bin/forgejo

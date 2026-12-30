@@ -1,0 +1,7 @@
+package is procps-ng
+version is 4.0.8
+the source lives at https://gitlab.com/procps-ng/procps
+license is GPL-2.0-or-later
+requires gcc
+requires make
+requires meson

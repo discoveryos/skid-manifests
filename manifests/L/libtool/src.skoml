@@ -1,0 +1,6 @@
+package is libtool
+version is 2.5.4
+the source lives at https://github.com/autotools-mirror/libtool
+license is GPL-2.0-or-later
+requires autoconf
+requires automake

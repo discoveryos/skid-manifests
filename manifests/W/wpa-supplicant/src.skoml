@@ -1,0 +1,6 @@
+package is wpa-supplicant
+version is 2.11
+the source lives at https://github.com/NetworkConfiguration/wpa_supplicant
+license is BSD-3-Clause
+requires gcc
+requires make

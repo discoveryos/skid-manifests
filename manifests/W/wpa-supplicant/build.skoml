@@ -1,0 +1,3 @@
+build with cp defconfig .config
+build with make -j{jobs}
+build with make PREFIX={prefix} install

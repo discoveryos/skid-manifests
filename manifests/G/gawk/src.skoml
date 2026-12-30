@@ -1,0 +1,6 @@
+package is gawk
+version is 5.3.2
+the source lives at https://github.com/onetrueawk/gawk
+license is GPL-3.0-or-later
+requires gcc
+requires make

@@ -1,0 +1,6 @@
+package is ninja
+version is 1.13.0
+the source lives at https://github.com/ninja-build/ninja
+license is Apache-2.0
+requires cc
+requires python3

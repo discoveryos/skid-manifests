@@ -1,0 +1,6 @@
+package is less
+version is 668
+the source lives at https://github.com/gwsw/less
+license is MIT
+requires gcc
+requires make

@@ -1,5 +1,5 @@
 package is libxkbcommon
-version is 1.8.1
+version is 1.13.3
 the source lives at https://github.com/xkbcommon/libxkbcommon
 license is MIT
 requires gcc

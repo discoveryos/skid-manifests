@@ -1,0 +1,6 @@
+package is minisign
+version is 0.11
+the source lives at https://github.com/jedisct1/minisign
+license is ISC
+requires cc
+requires make

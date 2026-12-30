@@ -1,5 +1,5 @@
 package is xorgproto
-version is 2024.1
+version is 2026.1
 the source lives at https://gitlab.freedesktop.org/xorg/proto/xorgproto
 license is MIT
 requires gcc

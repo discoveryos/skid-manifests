@@ -1,0 +1,3 @@
+build with make -j{jobs}
+build with make PREFIX={prefix} install
+build produces bin/dnsmasq

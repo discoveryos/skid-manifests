@@ -1,0 +1,2 @@
+release is https://ftp.gnu.org/gnu/cpio/cpio-{version}.tar.gz
+main executable is bin/cpio

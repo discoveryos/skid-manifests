@@ -1,0 +1,7 @@
+package is util-linux
+version is 2.41
+the source lives at https://github.com/util-linux/util-linux
+license is GPL-3.0-or-later
+requires gcc
+requires make
+requires pkg-config

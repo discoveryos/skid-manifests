@@ -1,0 +1,6 @@
+package is ca-certificates
+version is 2026.8.16
+the source lives at https://salsa.debian.org/debian/ca-certificates
+license is MPL-2.0
+requires gcc
+requires make

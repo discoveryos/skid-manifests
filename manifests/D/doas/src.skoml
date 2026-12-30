@@ -1,0 +1,6 @@
+package is doas
+version is 6.8.2
+the source lives at https://github.com/Duncaen/OpenDoas
+license is ISC
+requires cc
+requires make

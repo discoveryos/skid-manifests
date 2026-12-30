@@ -1,0 +1,6 @@
+package is dosfstools
+version is 4.2
+the source lives at https://github.com/dosfstools/dosfstools
+license is GPL-2.0-or-later
+requires gcc
+requires make

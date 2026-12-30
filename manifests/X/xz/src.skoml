@@ -1,0 +1,6 @@
+package is xz
+version is 5.6.4
+the source lives at https://github.com/tukaani-project/xz
+license is GPL-2.0-or-later
+requires gcc
+requires make

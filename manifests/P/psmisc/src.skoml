@@ -1,0 +1,6 @@
+package is psmisc
+version is 23.7
+the source lives at https://gitlab.com/psmisc/psmisc
+license is GPL-2.0-or-later
+requires gcc
+requires make

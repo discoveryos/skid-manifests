@@ -1,0 +1,6 @@
+package is e2fsprogs
+version is 1.47.3
+the source lives at https://github.com/tytso/e2fsprogs
+license is GPL-2.0-or-later
+requires gcc
+requires make

@@ -1,0 +1,6 @@
+package is lynx
+version is 2.9.2
+the source lives at https://github.com/ThomasDickey/lynx-snapshots
+license is GPL-2.0-or-later
+requires gcc
+requires make

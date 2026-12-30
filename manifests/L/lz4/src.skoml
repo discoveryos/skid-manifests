@@ -1,0 +1,6 @@
+package is lz4
+version is 1.10.0
+the source lives at https://github.com/lz4/lz4
+license is BSD-2-Clause
+requires gcc
+requires make

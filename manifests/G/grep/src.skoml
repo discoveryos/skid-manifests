@@ -1,0 +1,6 @@
+package is grep
+version is 3.12
+the source lives at https://github.com/bminor/grep
+license is GPL-3.0-or-later
+requires gcc
+requires make

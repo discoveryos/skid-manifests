@@ -1,0 +1,6 @@
+package is findutils
+version is 4.6.0
+the source lives at https://github.com/aflx/findutils
+license is GPL-3.0-or-later
+requires gcc
+requires make

@@ -1,0 +1,6 @@
+package is sed
+version is 4.9
+the source lives at https://github.com/Distrotech/sed
+license is GPL-3.0-or-later
+requires gcc
+requires make

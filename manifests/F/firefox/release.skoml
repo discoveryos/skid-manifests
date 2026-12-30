@@ -1,0 +1,2 @@
+release is https://ftp.mozilla.org/pub/firefox/releases/{version}/linux-{arch}/en-US/firefox-{version}.tar.bz2
+main executable is firefox

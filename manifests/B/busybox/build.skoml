@@ -1,0 +1,4 @@
+build with make defconfig
+build with make -j{jobs}
+build with make CONFIG_PREFIX={prefix} install
+build produces bin/busybox

@@ -1,0 +1,7 @@
+package is libjpeg-turbo
+version is 3.1.1
+the source lives at https://github.com/libjpeg-turbo/libjpeg-turbo
+license is BSD-3-Clause
+requires gcc
+requires make
+requires nasm

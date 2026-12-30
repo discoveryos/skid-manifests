@@ -1,0 +1,4 @@
+build with ./bootstrap
+build with ./configure --prefix={prefix}
+build with make -j{jobs}
+build with make install

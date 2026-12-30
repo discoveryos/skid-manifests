@@ -1,0 +1,6 @@
+package is gperf
+version is 3.1
+the source lives at https://github.com/gnu-gperf/gperf
+license is GPL-3.0-or-later
+requires gcc
+requires make

@@ -1,0 +1,2 @@
+build with python3 setup.py install --prefix={prefix}
+build produces bin/meson

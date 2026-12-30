@@ -1,0 +1,2 @@
+release is https://ftp.gnu.org/gnu/bison/bison-{version}.tar.gz
+main executable is bin/bison

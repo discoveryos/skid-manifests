@@ -1,5 +1,5 @@
 package is mesa
-version is 25.1.4
+version is 26.3.3
 the source lives at https://gitlab.freedesktop.org/mesa/mesa
 license is MIT
 depends on wayland ^1.23

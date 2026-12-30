@@ -1,0 +1,5 @@
+package is autoconf
+version is 2.72
+the source lives at https://github.com/autotools-mirror/autoconf
+license is GPL-2.0-or-later
+requires m4

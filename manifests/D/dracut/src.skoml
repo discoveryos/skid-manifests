@@ -1,0 +1,6 @@
+package is dracut
+version is 059
+the source lives at https://github.com/dracut-ng/dracut-ng
+license is GPL-2.0-or-later
+requires gcc
+requires make

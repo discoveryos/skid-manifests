@@ -1,0 +1,7 @@
+package is dbus
+version is 1.16.6
+the source lives at https://github.com/freedesktop/dbus
+license is AFL-2.1
+requires gcc
+requires make
+requires python3

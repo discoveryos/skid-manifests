@@ -1,0 +1,8 @@
+package is linux-headers
+version is 6.12.30
+the source lives at https://github.com/torvalds/linux
+license is GPL-2.0-only
+requires gcc
+requires make
+requires flex
+requires bison

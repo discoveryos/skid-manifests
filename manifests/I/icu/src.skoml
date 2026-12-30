@@ -1,0 +1,6 @@
+package is icu
+version is 77.1
+the source lives at https://github.com/unicode-org/icu
+license is Unicode-3.0
+requires gcc
+requires make

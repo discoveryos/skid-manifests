@@ -1,0 +1,4 @@
+build with cmake -B build -DCMAKE_INSTALL_PREFIX={prefix}
+build with cmake --build build
+build with cmake --install build
+build produces bin/minisign

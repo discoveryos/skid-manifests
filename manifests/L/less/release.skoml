@@ -1,0 +1,2 @@
+release is https://github.com/gwsw/less/archive/refs/tags/v{version}.tar.gz
+main executable is bin/less

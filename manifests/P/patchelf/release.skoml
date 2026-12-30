@@ -1,0 +1,2 @@
+release is https://github.com/NixOS/patchelf/archive/refs/tags/{version}.tar.gz
+main executable is bin/patchelf

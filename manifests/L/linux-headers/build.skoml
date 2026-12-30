@@ -1,0 +1,3 @@
+build with make defconfig
+build with make -j{jobs} headers
+build with make INSTALL_HDR_PATH={prefix} headers_install

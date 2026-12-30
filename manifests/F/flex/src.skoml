@@ -1,0 +1,6 @@
+package is flex
+version is 2.6.4
+the source lives at https://github.com/westes/flex
+license is BSD-2-Clause
+requires gcc
+requires make

@@ -1,0 +1,2 @@
+release is https://sourceware.org/pub/bzip2/bzip2-{version}.tar.gz
+main executable is bin/bzip2

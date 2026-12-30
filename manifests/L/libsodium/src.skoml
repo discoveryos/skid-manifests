@@ -1,0 +1,6 @@
+package is libsodium
+version is 1.0.20
+the source lives at https://github.com/jedisct1/libsodium
+license is ISC
+requires gcc
+requires make

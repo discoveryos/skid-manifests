@@ -1,0 +1,6 @@
+package is libwebp
+version is 1.5.0
+the source lives at https://github.com/webmproject/libwebp
+license is BSD-3-Clause
+requires gcc
+requires make

@@ -1,0 +1,6 @@
+package is w3m
+version is 0.5.3
+the source lives at https://github.com/tats/w3m
+license is MIT
+requires gcc
+requires make

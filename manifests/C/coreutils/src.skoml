@@ -1,0 +1,6 @@
+package is coreutils
+version is 9.7
+the source lives at https://github.com/coreutils/coreutils
+license is GPL-3.0-or-later
+requires gcc
+requires make

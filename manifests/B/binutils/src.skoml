@@ -1,0 +1,6 @@
+package is binutils
+version is 2.44
+the source lives at https://github.com/bminor/binutils-gdb
+license is GPL-3.0-or-later
+requires gcc
+requires make

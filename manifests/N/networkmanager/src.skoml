@@ -1,0 +1,8 @@
+package is networkmanager
+version is 1.52.0
+the source lives at https://github.com/NetworkManager/NetworkManager
+license is LGPL-2.1-or-later
+requires gcc
+requires make
+requires meson
+requires pkg-config

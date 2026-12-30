@@ -1,0 +1,6 @@
+package is sudo
+version is 1.9.16
+the source lives at https://github.com/sudo-project/sudo
+license is BSD-3-Clause
+requires gcc
+requires make

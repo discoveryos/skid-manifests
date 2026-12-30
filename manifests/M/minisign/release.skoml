@@ -1,0 +1,2 @@
+release is https://github.com/jedisct1/minisign/archive/refs/tags/{version}.tar.gz
+main executable is bin/minisign

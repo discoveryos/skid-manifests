@@ -1,0 +1,6 @@
+package is openrc
+version is 0.61
+the source lives at https://github.com/OpenRC/openrc
+license is BSD-2-Clause
+requires cc
+requires make

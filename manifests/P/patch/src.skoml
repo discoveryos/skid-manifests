@@ -1,0 +1,6 @@
+package is patch
+version is 2.7.6
+the source lives at https://github.com/autotools-mirror/patch
+license is GPL-3.0-or-later
+requires gcc
+requires make

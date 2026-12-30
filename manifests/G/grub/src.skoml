@@ -1,0 +1,7 @@
+package is grub
+version is 2.12
+the source lives at https://github.com/richardwells/grub
+license is GPL-3.0-or-later
+requires gcc
+requires make
+requires pkg-config

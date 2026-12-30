@@ -1,0 +1,6 @@
+package is xfsprogs
+version is 7.3.0
+the source lives at https://github.com/xfs-project/xfsprogs
+license is GPL-2.0-or-later
+requires gcc
+requires make

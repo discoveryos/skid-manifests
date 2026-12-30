@@ -1,0 +1,7 @@
+package is btrfs-progs
+version is 6.14
+the source lives at https://github.com/kdave/btrfs-progs
+license is GPL-3.0-or-later
+requires gcc
+requires make
+requires pkg-config

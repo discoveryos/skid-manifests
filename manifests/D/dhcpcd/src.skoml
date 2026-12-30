@@ -1,0 +1,6 @@
+package is dhcpcd
+version is 10.2.0
+the source lives at https://github.com/NetworkConfiguration/dhcpcd
+license is BSD-2-Clause
+requires gcc
+requires make

@@ -1,0 +1,6 @@
+package is zstd
+version is 1.5.7
+the source lives at https://github.com/facebook/zstd
+license is BSD-3-Clause
+requires gcc
+requires make

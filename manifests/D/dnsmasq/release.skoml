@@ -1,0 +1,2 @@
+release is https://thekelleys.org.uk/dnsmasq/dnsmasq-{version}.tar.gz
+main executable is bin/dnsmasq

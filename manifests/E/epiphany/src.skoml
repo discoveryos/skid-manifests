@@ -1,0 +1,7 @@
+package is epiphany
+version is 49.0
+the source lives at https://github.com/GNOME/epiphany
+license is GPL-3.0-or-later
+requires gcc
+requires make
+requires meson

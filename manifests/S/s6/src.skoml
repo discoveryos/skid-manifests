@@ -1,0 +1,6 @@
+package is s6
+version is 2.15.1
+the source lives at https://github.com/skarnet/s6
+license is ISC
+requires cc
+requires make
