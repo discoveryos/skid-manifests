@@ -1,0 +1,9 @@
+package is curl
+version is 8.12.1
+the source lives at https://github.com/curl/curl
+license is curl
+depends on zlib ^1.2
+depends on openssl ^3
+requires gcc
+requires make
+requires pkg-config

@@ -1,0 +1,6 @@
+package is pkg-config
+version is 0.29.2
+the source lives at https://gitlab.freedesktop.org/pkg-config/pkg-config
+license is GPL-2.0
+requires gcc
+requires make

@@ -1,0 +1,7 @@
+package is cmake
+version is 3.31.6
+the source lives at https://github.com/Kitware/CMake
+license is BSD-3-Clause
+requires gcc
+requires make
+requires python3

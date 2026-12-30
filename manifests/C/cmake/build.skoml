@@ -1,0 +1,3 @@
+build with ./bootstrap --prefix={prefix}
+build with make -j{jobs}
+build produces bin/cmake

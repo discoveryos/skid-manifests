@@ -1,0 +1,7 @@
+package is forgejo
+version is 8.0.5
+the source lives at https://codeberg.org/forgejo/forgejo
+license is GPL-3.0-or-later
+requires go
+requires git
+requires make

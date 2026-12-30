@@ -1,0 +1,6 @@
+package is ncurses
+version is 6.5
+the source lives at https://invisible-mirror.net/archives/ncurses/
+license is X11
+requires gcc
+requires make

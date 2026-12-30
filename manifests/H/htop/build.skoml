@@ -1,0 +1,4 @@
+build with ./autogen.sh
+build with ./configure --prefix={prefix}
+build with make -j{jobs}
+build produces bin/htop

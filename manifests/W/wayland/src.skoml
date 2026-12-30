@@ -1,0 +1,9 @@
+package is wayland
+version is 1.23.1
+the source lives at https://gitlab.freedesktop.org/wayland/wayland
+license is MIT
+depends on libxml2 ^2
+requires gcc
+requires make
+requires meson
+requires ninja

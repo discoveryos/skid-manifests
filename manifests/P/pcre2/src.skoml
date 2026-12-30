@@ -1,0 +1,6 @@
+package is pcre2
+version is 10.45
+the source lives at https://github.com/PCRE2Project/pcre2
+license is BSD-3-Clause
+requires gcc
+requires make

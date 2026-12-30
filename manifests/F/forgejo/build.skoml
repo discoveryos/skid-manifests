@@ -1,0 +1,3 @@
+build with make backend
+build with make build
+build produces bin/forgejo

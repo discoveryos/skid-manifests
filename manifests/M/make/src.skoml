@@ -1,0 +1,5 @@
+package is make
+version is 4.4.1
+the source lives at https://git.savannah.gnu.org/cgit/make.git
+license is GPL-3.0-or-later
+requires gcc

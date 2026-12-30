@@ -1,0 +1,2 @@
+release is https://github.com/Kitware/CMake/releases/download/v{version}/cmake-{version}.tar.gz
+main executable is bin/cmake

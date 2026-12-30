@@ -1,0 +1,6 @@
+package is sqlite
+version is 3.49.1
+the source lives at https://sqlite.org/src
+license is Public-Domain
+requires gcc
+requires make

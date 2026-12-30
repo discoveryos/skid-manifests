@@ -1,0 +1,8 @@
+package is htop
+version is 3.3.0
+the source lives at https://github.com/htop-dev/htop
+license is GPL-2.0-or-later
+depends on ncurses ^6
+requires gcc
+requires make
+requires autoconf

@@ -1,0 +1,2 @@
+release is https://ftp.gnu.org/gnu/make/make-{version}.tar.gz
+main executable is bin/make

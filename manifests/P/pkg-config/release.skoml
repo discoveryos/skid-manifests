@@ -1,0 +1,2 @@
+release is https://pkg-config.freedesktop.org/releases/pkg-config-{version}.tar.gz
+main executable is bin/pkg-config

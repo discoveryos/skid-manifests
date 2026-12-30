@@ -1,0 +1,3 @@
+build with ./Configure --prefix={prefix}
+build with make -j{jobs}
+build with make install

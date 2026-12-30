@@ -1,0 +1,7 @@
+package is gcc
+version is 15.1.0
+the source lives at https://github.com/gcc-mirror/gcc
+license is GPL-3.0-or-later
+requires gcc
+requires make
+requires python3

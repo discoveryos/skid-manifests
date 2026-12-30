@@ -1,0 +1,8 @@
+package is libxml2
+version is 2.13.6
+the source lives at https://gitlab.gnome.org/GNOME/libxml2
+license is MIT
+depends on zlib ^1.2
+requires gcc
+requires make
+requires pkg-config

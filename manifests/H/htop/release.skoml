@@ -1,0 +1,2 @@
+release is https://github.com/htop-dev/htop/archive/refs/tags/{version}.tar.gz
+main executable is bin/htop

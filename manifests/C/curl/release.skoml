@@ -1,0 +1,2 @@
+release is https://curl.se/download/curl-{version}.tar.gz
+main executable is bin/curl
