@@ -1,0 +1,58 @@
+name: manifests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  syntax:
+    name: .skoml syntax
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Build skid
+        run: |
+          git clone --depth 1 https://github.com/discoveryos/skid "$RUNNER_TEMP/skid"
+          cargo build --manifest-path "$RUNNER_TEMP/skid/Cargo.toml"
+
+      - name: Every manifest parses
+        env:
+          SKID: ${{ runner.temp }}/skid/target/debug/skid
+        run: python3 scripts/check.py syntax
+
+  checksums:
+    name: SHA-256 checksums
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Verify every declared checksum
+        run: python3 scripts/check.py hashes
+
+      - name: New packages must declare one
+        run: python3 scripts/check.py new-need-hash
+
+  reachability:
+    name: download URLs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check the URLs this change touches
+        if: github.event_name == 'pull_request'
+        run: python3 scripts/check.py urls --changed
+
+      - name: Check every URL
+        if: github.event_name != 'pull_request'
+        run: python3 scripts/check.py urls

@@ -1,0 +1,65 @@
+name: Package Request
+description: Ask for a package to be added to the skid index
+title: "Package: <project name>"
+labels: ["good first issue", "help wanted"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Two fields are enough. A maintainer or a first-time contributor
+        turns this into a manifest — see
+        [CONTRIBUTING.md](https://github.com/discoveryos/skid-manifests/blob/main/CONTRIBUTING.md)
+        if you would like to do it yourself.
+
+  - type: input
+    id: name
+    attributes:
+      label: Project name
+      description: The name the project is known by, as it should be installed (`skid install <name>`).
+      placeholder: ripgrep
+    validations:
+      required: true
+
+  - type: input
+    id: tarball
+    attributes:
+      label: Release tarball URL
+      description: >
+        A direct link to a **release archive** — `.tar.gz`, `.tar.xz` or
+        `.tar.bz2`. `.zip` is not supported. GitHub, GitLab and Codeberg
+        release pages all have one; a tag archive
+        (`…/archive/refs/tags/v1.2.3.tar.gz`) works too.
+      placeholder: https://github.com/BurntSushi/ripgrep/archive/refs/tags/16.0.0.tar.gz
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Optional — the version that tarball points at. Filled in automatically if left blank.
+      placeholder: "16.0.0"
+
+  - type: dropdown
+    id: build
+    attributes:
+      label: Build system
+      description: Optional, if you know it. Saves whoever picks this up a lookup.
+      options:
+        - Not sure
+        - cargo
+        - meson
+        - cmake
+        - autotools (`./configure && make`)
+        - make
+        - other
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Optional. Dependencies, a patch it needs, why it belongs in a system package manager.
+    validations:
+      required: false
