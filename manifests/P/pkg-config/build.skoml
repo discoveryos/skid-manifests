@@ -1,3 +1,4 @@
 build with ./configure --prefix={prefix} --with-internal-glib
 build with make -j{jobs}
+build with make install
 build produces bin/pkg-config

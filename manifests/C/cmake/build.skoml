@@ -1,3 +1,4 @@
 build with ./bootstrap --prefix={prefix}
 build with make -j{jobs}
+build with make install
 build produces bin/cmake

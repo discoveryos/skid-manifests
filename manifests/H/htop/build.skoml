@@ -1,4 +1,5 @@
 build with ./autogen.sh
 build with ./configure --prefix={prefix} CPPFLAGS=-I{dep:ncurses}/include LDFLAGS=-L{dep:ncurses}/lib
 build with make -j{jobs}
+build with make install
 build produces bin/htop
