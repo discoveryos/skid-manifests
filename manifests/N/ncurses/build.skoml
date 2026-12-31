@@ -1,3 +1,4 @@
-build with ./configure --prefix={prefix} --with-termlib --without-cxx-binding
-build with make -j{jobs}
-build with make install
+build with mkdir -p build && cd build && ../configure --prefix={prefix} --with-termlib --without-cxx-binding
+build with make -C build -j{jobs}
+build with make -C build install
+build with rm -rf build
