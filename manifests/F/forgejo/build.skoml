@@ -1,3 +1,7 @@
+# `make build` is frontend + backend, and the frontend needs npm (absent
+# here) — but the source tarball is cut after `frontend`, so public/assets
+# is already built and only the backend has to be compiled.
+# EXECUTABLE defaults to `gitea`, so the binary has to be renamed.
 build with make backend
-build with make build
+build with mkdir -p bin && mv gitea bin/forgejo
 build produces bin/forgejo

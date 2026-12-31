@@ -2,6 +2,7 @@ package is forgejo
 version is 17.0.5
 the source lives at https://codeberg.org/forgejo/forgejo
 license is GPL-3.0-or-later
+requires gcc
 requires go
 requires git
 requires make
