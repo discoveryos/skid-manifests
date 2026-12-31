@@ -1,0 +1,11 @@
+package is gstreamer
+version is 1.29.2
+the source lives at https://gitlab.freedesktop.org/gstreamer/gstreamer
+license is LGPL-2.1-or-later
+depends on glib
+depends on libxml2
+requires meson
+requires ninja
+requires gcc
+requires make
+requires pkg-config

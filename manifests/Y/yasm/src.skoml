@@ -1,0 +1,6 @@
+package is yasm
+version is 1.3.0
+the source lives at http://www.tortall.net/projects/yasm
+license is BSD-2-Clause
+requires gcc
+requires make

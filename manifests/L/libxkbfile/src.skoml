@@ -1,0 +1,9 @@
+package is libxkbfile
+version is 1.2.0
+the source lives at https://gitlab.freedesktop.org/xorg/lib/libxkbfile
+license is MIT
+depends on xorgproto
+depends on libxcb
+requires gcc
+requires make
+requires pkg-config

@@ -1,0 +1,9 @@
+package is xcb-util-keysyms
+version is 0.4.1
+the source lives at https://gitlab.freedesktop.org/xcb/util-keysyms
+license is MIT
+depends on libxcb
+depends on xcb-util
+requires gcc
+requires make
+requires pkg-config

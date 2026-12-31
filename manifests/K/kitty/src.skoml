@@ -1,0 +1,13 @@
+package is kitty
+version is 0.51.1
+the source lives at https://github.com/kovidgoyal/kitty
+license is GPL-2.0-only
+depends on fontconfig
+depends on freetype
+depends on libxkbcommon
+depends on wayland
+depends on harfbuzz
+requires gcc
+requires make
+requires python3
+requires pkg-config

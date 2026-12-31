@@ -1,0 +1,3 @@
+build with meson setup build --prefix={prefix} -Dman-pages=disabled -Dbackend-default=wayland
+build with ninja -C build
+build with ninja -C build install

@@ -1,0 +1,15 @@
+package is sway
+version is 1.12
+the source lives at https://github.com/swaywm/sway
+license is MIT
+depends on wayland
+depends on wayland-protocols
+depends on wlroots
+depends on pcre2
+depends on json-c
+depends on libxkbcommon
+requires meson
+requires ninja
+requires gcc
+requires make
+requires pkg-config

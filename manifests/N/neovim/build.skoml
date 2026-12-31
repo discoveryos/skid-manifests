@@ -1,0 +1,3 @@
+build with cmake -S . -B build -G Ninja -DCMAKE_INSTALL_PREFIX={prefix} -DCMAKE_BUILD_TYPE=Release
+build with cmake --build build -j{jobs}
+build with cmake --install build

@@ -1,0 +1,8 @@
+package is seatd
+version is 0.9.3
+the source lives at https://github.com/kennylevinsen/seatd
+license is MIT
+requires meson
+requires ninja
+requires gcc
+requires make

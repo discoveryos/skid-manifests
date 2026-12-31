@@ -1,0 +1,3 @@
+build with meson setup build --prefix={prefix} -Ddocs=false -Dman-pages=disabled -Dxwayland=true
+build with ninja -C build
+build with ninja -C build install

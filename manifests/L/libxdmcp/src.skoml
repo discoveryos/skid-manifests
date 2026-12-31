@@ -1,0 +1,9 @@
+package is libxdmcp
+version is 1.1.5
+the source lives at https://gitlab.freedesktop.org/xorg/lib/libXdmcp
+license is MIT
+depends on xorgproto
+depends on libxcb
+requires gcc
+requires make
+requires pkg-config

@@ -1,0 +1,6 @@
+package is libxtrans
+version is 1.6.0
+the source lives at https://gitlab.freedesktop.org/xorg/lib/libxtrans
+license is MIT
+requires gcc
+requires make

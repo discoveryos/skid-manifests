@@ -1,0 +1,6 @@
+package is libxcvt
+version is 0.1.3
+the source lives at https://gitlab.freedesktop.org/xorg/lib/libxcvt
+license is MIT
+requires meson
+requires ninja

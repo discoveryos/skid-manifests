@@ -1,0 +1,2 @@
+build with mkdir -p {prefix}/share/fonts/truetype/noto
+build with find . -name '*.ttf' -exec cp {} {prefix}/share/fonts/truetype/noto/ +

@@ -1,0 +1,19 @@
+package is weston
+version is 16.0.93
+the source lives at https://gitlab.freedesktop.org/wayland/weston
+license is MIT
+depends on wayland
+depends on wayland-protocols
+depends on cairo
+depends on libxkbcommon
+depends on pixman
+depends on libinput
+depends on libdrm
+depends on seatd
+depends on eudev
+depends on mesa
+requires meson
+requires ninja
+requires gcc
+requires make
+requires pkg-config

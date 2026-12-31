@@ -1,0 +1,6 @@
+package is libevdev
+version is 1.14.0
+the source lives at https://gitlab.freedesktop.org/freedesktop/libevdev
+license is MIT-X11
+requires meson
+requires ninja

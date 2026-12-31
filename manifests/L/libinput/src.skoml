@@ -1,0 +1,12 @@
+package is libinput
+version is 1.33.1
+the source lives at https://gitlab.freedesktop.org/freedesktop/libinput
+license is MIT-X11
+depends on libevdev
+depends on mtdev
+depends on eudev
+requires meson
+requires ninja
+requires gcc
+requires make
+requires pkg-config

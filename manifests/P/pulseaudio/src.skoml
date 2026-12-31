@@ -1,0 +1,12 @@
+package is pulseaudio
+version is 17.0
+the source lives at https://gitlab.freedesktop.org/pulseaudio/pulseaudio
+license is LGPL-2.1-or-later
+depends on alsa-lib
+depends on glib
+depends on dbus
+requires meson
+requires ninja
+requires gcc
+requires make
+requires pkg-config

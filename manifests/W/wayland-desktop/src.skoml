@@ -1,0 +1,13 @@
+package is wayland-desktop
+version is 1.0.0
+depends on wayland
+depends on wayland-protocols
+depends on sway
+depends on wlroots
+depends on foot
+depends on mesa
+depends on gtk4
+depends on libxkbcommon
+depends on dejavu-fonts
+depends on adwaita-icon-theme
+depends on pipewire

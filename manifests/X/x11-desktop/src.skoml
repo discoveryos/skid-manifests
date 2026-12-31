@@ -1,0 +1,10 @@
+package is x11-desktop
+version is 1.0.0
+depends on x11
+depends on xorgproto
+depends on xorg-server
+depends on i3
+depends on mesa
+depends on fontconfig
+depends on dejavu-fonts
+depends on adwaita-icon-theme

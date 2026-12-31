@@ -1,0 +1,3 @@
+build with meson setup build --prefix={prefix} -Dexamples=disabled -Dtests=disabled
+build with ninja -C build
+build with ninja -C build install

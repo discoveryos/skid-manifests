@@ -1,0 +1,8 @@
+package is xcb-proto
+version is 1.17.0
+the source lives at https://gitlab.freedesktop.org/xorg/xcb-proto
+license is MIT
+depends on libxml2
+requires gcc
+requires make
+requires python3

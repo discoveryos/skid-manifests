@@ -1,0 +1,15 @@
+package is foot
+version is 1.29.0
+the source lives at https://codeberg.org/dnkl/foot
+license is MIT
+depends on wayland
+depends on wayland-protocols
+depends on libxkbcommon
+depends on fontconfig
+depends on freetype
+depends on fcft
+requires meson
+requires ninja
+requires gcc
+requires make
+requires pkg-config

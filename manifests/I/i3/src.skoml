@@ -1,0 +1,13 @@
+package is i3
+version is 4.25.1
+the source lives at https://github.com/i3/i3
+license is BSD-3-Clause
+depends on libxcb
+depends on xcb-util
+depends on xcb-util-keysyms
+depends on xcb-util-wm
+depends on xcb-util-xrm
+depends on libxkbcommon
+depends on pcre2
+requires gcc
+requires make

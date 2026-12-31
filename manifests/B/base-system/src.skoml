@@ -1,0 +1,17 @@
+package is base-system
+version is 1.0.0
+depends on bash
+depends on coreutils
+depends on util-linux
+depends on procps-ng
+depends on grep
+depends on sed
+depends on findutils
+depends on gzip
+depends on tar
+depends on ncurses
+depends on zlib
+depends on ca-certificates
+depends on curl
+depends on iproute2
+depends on less

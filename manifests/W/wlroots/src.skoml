@@ -1,0 +1,22 @@
+package is wlroots
+version is 0.20.3
+the source lives at https://gitlab.freedesktop.org/wlroots/wlroots
+license is MIT
+depends on wayland
+depends on wayland-protocols
+depends on libinput
+depends on libdrm
+depends on pixman
+depends on libxkbcommon
+depends on seatd
+depends on eudev
+depends on libxcb
+depends on xcb-util
+depends on xcb-util-wm
+depends on xcb-util-image
+depends on xorgproto
+requires meson
+requires ninja
+requires gcc
+requires make
+requires pkg-config

@@ -1,0 +1,8 @@
+package is media-stack
+version is 1.0.0
+depends on ffmpeg
+depends on gstreamer
+depends on pipewire
+depends on pulseaudio
+depends on alsa-lib
+depends on sdl2

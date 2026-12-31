@@ -1,0 +1,11 @@
+package is fcft
+version is 3.4.1
+the source lives at https://codeberg.org/dnkl/fcft
+license is MIT
+depends on fontconfig
+depends on freetype
+requires meson
+requires ninja
+requires gcc
+requires make
+requires pkg-config

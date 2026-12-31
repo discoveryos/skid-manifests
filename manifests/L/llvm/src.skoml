@@ -1,0 +1,10 @@
+package is llvm
+version is 23.1.8
+the source lives at https://github.com/llvm/llvm-project
+license is Apache-2.0-with-LLVM-exception
+depends on zlib
+requires cmake
+requires ninja
+requires gcc
+requires make
+requires python3

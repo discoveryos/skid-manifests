@@ -1,0 +1,8 @@
+package is neovim
+version is 0.13.0
+the source lives at https://github.com/neovim/neovim
+license is Apache-2.0
+requires cmake
+requires ninja
+requires gcc
+requires make

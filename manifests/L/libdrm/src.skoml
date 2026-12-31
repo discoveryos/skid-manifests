@@ -1,0 +1,7 @@
+package is libdrm
+version is 2.4.134
+the source lives at https://gitlab.freedesktop.org/freedesktop/libdrm
+license is MIT
+requires meson
+requires ninja
+requires pkg-config

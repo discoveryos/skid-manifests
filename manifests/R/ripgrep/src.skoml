@@ -1,0 +1,5 @@
+package is ripgrep
+version is 16.0.0
+the source lives at https://github.com/BurntSushi/ripgrep
+license is MIT
+requires cargo

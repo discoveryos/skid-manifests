@@ -1,0 +1,3 @@
+build with meson setup build --prefix={prefix} -Dgrapheme-shaping=false -Drun-shaping=false -Dtext-shaping=false
+build with ninja -C build
+build with ninja -C build install

@@ -1,0 +1,6 @@
+package is nasm
+version is 3.02
+the source lives at https://www.nasm.us
+license is BSD-2-Clause
+requires gcc
+requires make

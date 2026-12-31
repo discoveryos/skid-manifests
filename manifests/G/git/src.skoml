@@ -1,0 +1,10 @@
+package is git
+version is 2.98.0
+the source lives at https://github.com/git/git
+license is GPL-2.0-only
+depends on zlib
+depends on openssl
+depends on curl
+depends on pcre2
+requires gcc
+requires make

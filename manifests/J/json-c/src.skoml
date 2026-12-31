@@ -1,0 +1,7 @@
+package is json-c
+version is 0.19
+the source lives at https://github.com/json-c/json-c
+license is MIT
+requires cmake
+requires gcc
+requires make

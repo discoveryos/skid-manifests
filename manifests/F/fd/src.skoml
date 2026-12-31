@@ -1,0 +1,5 @@
+package is fd
+version is 10.5.2
+the source lives at https://github.com/sharkdp/fd
+license is MIT
+requires cargo

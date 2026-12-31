@@ -1,0 +1,16 @@
+package is dev-tools
+version is 1.0.0
+depends on gcc
+depends on binutils
+depends on make
+depends on cmake
+depends on meson
+depends on ninja
+depends on pkg-config
+depends on git
+depends on neovim
+depends on ripgrep
+depends on fd
+depends on autoconf
+depends on automake
+depends on libtool

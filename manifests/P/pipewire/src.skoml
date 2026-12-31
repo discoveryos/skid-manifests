@@ -1,0 +1,13 @@
+package is pipewire
+version is 1.6.12
+the source lives at https://gitlab.freedesktop.org/pipewire/pipewire
+license is MIT
+depends on alsa-lib
+depends on wayland
+depends on eudev
+depends on dbus
+requires meson
+requires ninja
+requires gcc
+requires make
+requires pkg-config

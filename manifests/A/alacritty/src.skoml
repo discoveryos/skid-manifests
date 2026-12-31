@@ -1,0 +1,8 @@
+package is alacritty
+version is 0.17.0
+the source lives at https://github.com/alacritty/alacritty
+license is Apache-2.0
+depends on fontconfig
+depends on freetype
+requires cargo
+requires pkg-config

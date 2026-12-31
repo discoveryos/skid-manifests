@@ -1,0 +1,7 @@
+package is wayland-protocols
+version is 1.50
+the source lives at https://gitlab.freedesktop.org/wayland/wayland-protocols
+license is MIT
+depends on wayland
+requires meson
+requires ninja

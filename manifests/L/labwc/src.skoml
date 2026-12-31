@@ -1,0 +1,13 @@
+package is labwc
+version is 0.20.4
+the source lives at https://github.com/labwc/labwc
+license is MIT
+depends on wlroots
+depends on wayland
+depends on wayland-protocols
+depends on libxkbcommon
+requires meson
+requires ninja
+requires gcc
+requires make
+requires pkg-config

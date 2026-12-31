@@ -1,0 +1,2 @@
+build with mkdir -p {prefix}/share/fonts/truetype/dejavu
+build with cp fonts/*.ttf {prefix}/share/fonts/truetype/dejavu/

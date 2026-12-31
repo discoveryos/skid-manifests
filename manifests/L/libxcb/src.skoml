@@ -1,0 +1,12 @@
+package is libxcb
+version is 1.13.1
+the source lives at https://gitlab.freedesktop.org/xorg/lib/libxcb
+license is MIT
+depends on xorgproto
+depends on libxau
+depends on libxdmcp
+depends on xcb-proto
+requires gcc
+requires make
+requires python3
+requires pkg-config

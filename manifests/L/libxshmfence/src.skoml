@@ -1,0 +1,7 @@
+package is libxshmfence
+version is 1.3.3
+the source lives at https://gitlab.freedesktop.org/xorg/lib/libxshmfence
+license is MIT
+depends on xorgproto
+requires gcc
+requires make

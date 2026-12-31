@@ -1,0 +1,2 @@
+build with make prefix={prefix} -j{jobs}
+build with make install prefix={prefix}

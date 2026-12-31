@@ -1,0 +1,5 @@
+package is noto-fonts
+version is 20201206
+the source lives at https://github.com/notofonts/noto-fonts
+license is OFL-1.1
+depends on fontconfig

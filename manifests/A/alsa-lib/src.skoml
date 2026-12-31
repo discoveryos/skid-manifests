@@ -1,0 +1,6 @@
+package is alsa-lib
+version is 1.2.16.1
+the source lives at https://github.com/alsa-project/alsa-lib
+license is LGPL-2.1-or-later
+requires gcc
+requires make

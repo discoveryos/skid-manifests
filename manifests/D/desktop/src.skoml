@@ -1,0 +1,12 @@
+package is desktop
+version is 1.0.0
+depends on gtk4
+depends on qt6
+depends on mesa
+depends on fontconfig
+depends on dejavu-fonts
+depends on noto-fonts
+depends on adwaita-icon-theme
+depends on pipewire
+depends on foot
+depends on git

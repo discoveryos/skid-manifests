@@ -1,0 +1,8 @@
+package is adwaita-icon-theme
+version is 51.0
+the source lives at https://gitlab.gnome.org/GNOME/adwaita-icon-theme
+license is CC-BY-SA-3.0
+requires meson
+requires ninja
+requires gcc
+requires make

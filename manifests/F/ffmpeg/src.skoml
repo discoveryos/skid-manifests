@@ -1,0 +1,8 @@
+package is ffmpeg
+version is 9.1
+the source lives at https://ffmpeg.org
+license is LGPL-2.1-or-later
+requires gcc
+requires make
+requires nasm
+requires yasm

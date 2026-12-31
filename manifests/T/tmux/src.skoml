@@ -1,0 +1,8 @@
+package is tmux
+version is 3.8
+the source lives at https://github.com/tmux/tmux
+license is ISC
+depends on libevent
+depends on ncurses
+requires gcc
+requires make

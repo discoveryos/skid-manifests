@@ -1,0 +1,25 @@
+package is xorg-server
+version is 26.1.0
+the source lives at https://gitlab.freedesktop.org/xorg/xserver
+license is MIT
+depends on xorgproto
+depends on pixman
+depends on libxau
+depends on libxdmcp
+depends on libxcb
+depends on xcb-util
+depends on xcb-util-wm
+depends on xcb-util-image
+depends on libxtrans
+depends on libxcvt
+depends on libxkbfile
+depends on libxshmfence
+depends on libdrm
+depends on wayland
+depends on wayland-protocols
+depends on libxkbcommon
+requires meson
+requires ninja
+requires gcc
+requires make
+requires pkg-config
